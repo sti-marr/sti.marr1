@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EZ2H757C6E"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-EZ2H757C6E');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis dedicatorias “migajeras”</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html, body { height: 100%; }
+
+        body {
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            overflow: hidden;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        /* Tono de la escena mientras carga (sin negro) */
+        html {
+            background: #7a593b url("data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAqABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDzPQvDLakHl1XVG88Si48iMqkSNtwQARubgAA+oNddL8MJ7WxTV7CNI7Q/MryyearN2YHO7A74/I4rpfDGtQXFvH5nga1kZduXjk27uM5GU5Br1G31yeLwi1z/AMIcBbLL5fk7gXzjOQMdK+cxGOqxnblsvk/yZ9DQwdNwve7+5fifPfiWJ72xitryzggvYj88lrGPLdOOSQc59sUV22v+KrC2eZk+H8QLHLFnxn/x2iuuhi63LpSf3x/zOOvhaXP/ABEvkzzTw3P4h8PQJa6ZeWuqQQKXaIXRby1VSWCueML68jJAFd7ZePten8K+Td2kMPmD7QmLvEmzDY+X3AJ9eK8LsW1ma8udC8HXL69C9mJZX8sD7PyWbbk4HOOnc4xmtOPxBf3ngq4W+tLiCTTY1tprmaUecs7OPmZThiqqQNnPt61yVKEpNap6r112uvPsddLERino1o/TTs/Ludd4j8QmC7W21CN7SaddyCR/v9Oh6Hr2orlNQ1HSLV7K0a11qS7umjYR8tLHGuWMke7ODIwB2joBiiuuFecIL3L/ANepzTowqTb57f16GRf+Nz4fNvD4e0kaOTFm4imtQN7plY35yxdPXOGI5B5rq/EX/CP6v8OUt55Wgu7ezW8ku4trr5gG5o9qkBsbjxk7dx9K8/8AijNNN9kaaV5GWWZQXYkgA8DntXFJI+9Y97bFcMq54BOMkD14FVTwsK1OFWPuvfu/m2Z1MTOjUqUpe8tuy+SWx3Fz4j07T9H0m80mymt9YWMiS5kViHGXVxuLfOCSO3HTPFFejftCRxr4MQrGoK3NuFwOgMZJx9TzRV4L2WKpe0lDq99epGN9rhavs4z6LbQ//9k=") center / cover no-repeat fixed;
+        }
+
+        /* Entrada: toda la página (fondo, tarjeta y reproductor juntos) pasa de
+           desenfocada a nítida. Es un velo encima que se desvanece; la página en sí
+           no se mueve ni cambia, así nada aparece de golpe ni da saltos. */
+        #intro {
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            pointer-events: none;
+            background: rgba(122, 89, 59, 0.18);
+            -webkit-backdrop-filter: blur(16px);
+                    backdrop-filter: blur(16px);
+            will-change: opacity;
+            animation: introOut 1.2s cubic-bezier(.45, 0, .2, 1) .08s forwards;
+        }
+        @keyframes introOut {
+            to { opacity: 0; visibility: hidden; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            #intro { animation-duration: .4s; }
+        }
+
+        /* Fondo pintado por el navegador desde el primer instante, con el mismo
+           encuadre exacto que la animación: cuando esta arranca encima, no se nota
+           ningún cambio, solo empieza el movimiento. */
+        #bg-blur {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            background: url("data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAqABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDzPQvDLakHl1XVG88Si48iMqkSNtwQARubgAA+oNddL8MJ7WxTV7CNI7Q/MryyearN2YHO7A74/I4rpfDGtQXFvH5nga1kZduXjk27uM5GU5Br1G31yeLwi1z/AMIcBbLL5fk7gXzjOQMdK+cxGOqxnblsvk/yZ9DQwdNwve7+5fifPfiWJ72xitryzggvYj88lrGPLdOOSQc59sUV22v+KrC2eZk+H8QLHLFnxn/x2iuuhi63LpSf3x/zOOvhaXP/ABEvkzzTw3P4h8PQJa6ZeWuqQQKXaIXRby1VSWCueML68jJAFd7ZePten8K+Td2kMPmD7QmLvEmzDY+X3AJ9eK8LsW1ma8udC8HXL69C9mJZX8sD7PyWbbk4HOOnc4xmtOPxBf3ngq4W+tLiCTTY1tprmaUecs7OPmZThiqqQNnPt61yVKEpNap6r112uvPsddLERino1o/TTs/Ludd4j8QmC7W21CN7SaddyCR/v9Oh6Hr2orlNQ1HSLV7K0a11qS7umjYR8tLHGuWMke7ODIwB2joBiiuuFecIL3L/ANepzTowqTb57f16GRf+Nz4fNvD4e0kaOTFm4imtQN7plY35yxdPXOGI5B5rq/EX/CP6v8OUt55Wgu7ezW8ku4trr5gG5o9qkBsbjxk7dx9K8/8AijNNN9kaaV5GWWZQXYkgA8DntXFJI+9Y97bFcMq54BOMkD14FVTwsK1OFWPuvfu/m2Z1MTOjUqUpe8tuy+SWx3Fz4j07T9H0m80mymt9YWMiS5kViHGXVxuLfOCSO3HTPFFejftCRxr4MQrGoK3NuFwOgMZJx9TzRV4L2WKpe0lDq99epGN9rhavs4z6LbQ//9k=") center / 100% auto no-repeat;
+            pointer-events: none;
+        }
+        #bg-still {
+            position: fixed;
+            top: 0; left: 50%;
+            transform: translateX(-50%);
+            height: min(112vh, 176.842vw);
+            height: min(112dvh, 176.842vw);
+            width: auto;
+            max-width: none;
+            z-index: 0;
+            pointer-events: none;
+            user-select: none;
+            -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+                    mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+        }
+        /* Celular / pantalla alta: la foto llena toda la pantalla */
+        @media (max-aspect-ratio: 570/1008) {
+            #bg-blur { display: none; }
+            #bg-still {
+                height: 100vh; height: 100dvh;
+                -webkit-mask-image: none; mask-image: none;
+            }
+        }
+
+        #particle-canvas {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100vw; height: 100vh; height: 100dvh;
+            z-index: 0;
+        }
+
+        /* Textura sutil de partículas sobre el lienzo */
+        .grain {
+            position: fixed;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+            background-image: radial-gradient(circle at center, rgba(0,0,0,0) 52%, rgba(0,0,0,0.20) 78%);
+            background-size: 3px 3px;
+            opacity: 0.35;
+        }
+
+        .card {
+            background: rgba(10, 5, 2, 0.28);
+            backdrop-filter: blur(2px);
+            -webkit-backdrop-filter: blur(2px);
+            border: 1px solid rgba(255, 236, 200, 0.35);
+            border-radius: 22px;
+            padding: 44px 36px 40px;
+            width: 90%;
+            max-width: 440px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(255, 220, 160, 0.08);
+            animation: float 7s ease-in-out infinite;
+            z-index: 2;
+            position: relative;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        h1 {
+            color: #fff8ea;
+            font-family: 'Times New Roman', Times, serif;
+            font-style: italic;
+            font-weight: 400;
+            font-size: clamp(2rem, 7vw, 2.5rem);
+            line-height: 1.15;
+            letter-spacing: 0.5px;
+            text-shadow: 0 2px 12px rgba(0,0,0,0.85), 0 0 26px rgba(255, 190, 90, 0.25);
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin: 20px auto 30px;
+            width: 70%;
+        }
+        .divider::before, .divider::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255, 220, 150, 0.8));
+        }
+        .divider::after { transform: scaleX(-1); }
+        .divider span {
+            width: 7px; height: 7px;
+            transform: rotate(45deg);
+            border: 1px solid rgba(255, 225, 160, 0.9);
+            box-shadow: 0 0 8px rgba(255, 200, 100, 0.6);
+        }
+
+        .links { display: flex; flex-direction: column; gap: 14px; }
+
+        .btn {
+            display: block;
+            text-decoration: none;
+            color: #fff8ea;
+            font-family: 'Times New Roman', Times, serif;
+            font-style: italic;
+            font-weight: 400;
+            font-size: 1.2rem;
+            letter-spacing: 0.4px;
+            padding: 15px 18px;
+            border-radius: 12px;
+            background: rgba(0, 0, 0, 0.32);
+            border: 1px solid rgba(255, 236, 200, 0.4);
+            transition: all 0.35s ease;
+            text-shadow: 0 1px 4px rgba(0,0,0,0.9);
+        }
+
+        .btn:hover {
+            background: rgba(0, 0, 0, 0.5);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.5);
+            letter-spacing: 0.9px;
+        }
+
+        .btn:nth-child(1):hover { box-shadow: 0 0 16px #f1c40f; border-color: #f1c40f; }
+        .btn:nth-child(2):hover { box-shadow: 0 0 16px #ff8c00; border-color: #ff8c00; }
+        .btn:nth-child(3):hover { box-shadow: 0 0 16px #ffd700; border-color: #ffd700; }
+
+        @media (max-width: 480px) {
+            .card { padding: 36px 24px 32px; }
+            .btn { font-size: 1.02rem; padding: 14px 10px; }
+        }
+
+        /* ===== Mascota + reproductor de música (abajo a la derecha) ===== */
+        :root {
+            --mascot-w: clamp(96px, 30vw, 150px);
+            --mascot-h: calc(var(--mascot-w) * 0.806);
+            --player-open-h: 120px;
+            --dock-open-h: calc(var(--mascot-h) + var(--player-open-h) + 14px);
+            --card-h: 382px;
+        }
+        @media (max-width: 360px) { :root { --card-h: 402px; } }
+        @media (min-width: 481px) { :root { --card-h: 428px; } }
+
+        /* Si el reproductor abierto no cabe bajo la tarjeta, la tarjeta sube un poco
+           (de forma fija, para que no se mueva cuando se abre o se cierra) */
+        body { padding-bottom: max(0px, min(calc(2 * var(--dock-open-h) - (100vh - var(--card-h))), calc(100vh - var(--card-h) - 16px))); }
+        @supports (height: 100dvh) {
+            body { padding-bottom: max(0px, min(calc(2 * var(--dock-open-h) - (100dvh - var(--card-h))), calc(100dvh - var(--card-h) - 16px))); }
+        }
+        @media (min-width: 1130px) { body { padding-bottom: 0; } }
+
+        .dock {
+            position: fixed;
+            right: 12px;
+            bottom: 12px;
+            z-index: 20;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            pointer-events: none;
+        }
+
+        .mascot {
+            display: block;
+            position: relative;
+            z-index: 2;
+            width: var(--mascot-w);
+            height: auto;
+            margin-bottom: -6px;
+            pointer-events: auto;
+            cursor: pointer;
+            -webkit-tap-highlight-color: transparent;
+            transition: transform .35s cubic-bezier(.34, 1.56, .64, 1);
+            user-select: none;
+            -webkit-user-drag: none;
+            filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.5));
+        }
+
+        .player {
+            position: relative;
+            z-index: 1;
+            pointer-events: auto;
+            width: 150px;
+            padding: 8px;
+            border-radius: 30px;
+            color: #fff8ea;
+            font-family: 'Times New Roman', Times, serif;
+            background: rgba(10, 5, 2, 0.55);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border: 1px solid rgba(255, 236, 200, 0.38);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(255, 220, 160, 0.08);
+            transition: width .38s cubic-bezier(.4, 0, .2, 1), padding .38s cubic-bezier(.4, 0, .2, 1), border-radius .38s;
+        }
+        .player.open {
+            width: min(348px, calc(100vw - 24px));
+            padding: 12px 14px 10px;
+            border-radius: 22px;
+        }
+
+        /* Filas que solo se ven con el reproductor abierto */
+        .p-row {
+            display: grid;
+            grid-template-rows: 0fr;
+            opacity: 0;
+            visibility: hidden;
+            transition: grid-template-rows .38s cubic-bezier(.4, 0, .2, 1), opacity .25s, visibility 0s .38s;
+        }
+        .p-row > .in { overflow: hidden; min-height: 0; }
+        .player.open .p-row {
+            grid-template-rows: 1fr;
+            opacity: 1;
+            visibility: visible;
+            transition: grid-template-rows .38s cubic-bezier(.4, 0, .2, 1), opacity .3s .1s, visibility 0s;
+        }
+
+        .p-info .pad {
+            padding: 0 0 6px;
+            text-align: center;
+            line-height: 1.2;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+        }
+        .p-title { font-style: italic; font-size: 1.05rem; color: #fff8ea; }
+        .p-artist { font-size: .85rem; color: rgba(255, 226, 180, 0.85); }
+
+        .p-seek .pad { display: flex; align-items: center; gap: 8px; padding: 0 2px 6px; }
+        .time {
+            min-width: 2.3em;
+            font-style: italic;
+            font-size: .8rem;
+            color: rgba(255, 248, 234, 0.9);
+            font-variant-numeric: tabular-nums;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+        }
+        .time.dur { text-align: right; }
+
+        .p-controls { display: flex; align-items: center; justify-content: center; }
+
+        .pbtn {
+            flex: 0 0 auto;
+            width: 36px;
+            height: 36px;
+            margin: 0 2px;
+            padding: 0;
+            border: 0;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            color: #fff8ea;
+            cursor: pointer;
+            background: rgba(0, 0, 0, 0.32);
+            box-shadow: inset 0 0 0 1px rgba(255, 236, 200, 0.4);
+            -webkit-tap-highlight-color: transparent;
+            transition: background .3s ease, box-shadow .3s ease, transform .3s ease, color .3s ease,
+                        max-width .38s cubic-bezier(.4, 0, .2, 1), margin .38s cubic-bezier(.4, 0, .2, 1), opacity .25s, visibility 0s;
+        }
+        .pbtn svg { width: 19px; height: 19px; display: block; }
+        .pbtn:hover { background: rgba(0, 0, 0, 0.5); transform: translateY(-2px); box-shadow: inset 0 0 0 1px #ff8c00, 0 0 12px rgba(255, 140, 0, 0.75); }
+        .pbtn:active { transform: translateY(0) scale(.95); }
+        .pbtn.main {
+            width: 44px;
+            height: 44px;
+            background: rgba(255, 190, 90, 0.16);
+            box-shadow: inset 0 0 0 1px rgba(255, 220, 150, 0.7), 0 0 14px rgba(255, 190, 90, 0.25);
+        }
+        .pbtn.main svg { width: 22px; height: 22px; }
+        .pbtn.main:hover { box-shadow: inset 0 0 0 1px #ffd700, 0 0 16px #ffd700; }
+        .pbtn:focus-visible, .range:focus-visible { outline: 2px solid #ffd700; outline-offset: 2px; }
+
+        /* Botones y volumen que aparecen al abrir */
+        .extra {
+            max-width: 0;
+            margin: 0;
+            opacity: 0;
+            visibility: hidden;
+            overflow: hidden;
+            transition: max-width .38s cubic-bezier(.4, 0, .2, 1), margin .38s cubic-bezier(.4, 0, .2, 1), opacity .25s, visibility 0s .38s;
+        }
+        .player.open .extra {
+            max-width: 36px;
+            margin: 0 2px;
+            opacity: 1;
+            visibility: visible;
+            transition: max-width .38s cubic-bezier(.4, 0, .2, 1), margin .38s cubic-bezier(.4, 0, .2, 1), opacity .3s .1s, visibility 0s;
+        }
+        .pbtn.extra:hover { transform: translateY(-2px); }
+        .vol { flex: 1 1 0; min-width: 0; }
+        .player.open .vol.extra { max-width: 100px; margin: 0 0 0 8px; }
+
+        /* Iconos que cambian de estado */
+        #btn-play .i-pause, #btn-mute .i-off { display: none; }
+        #btn-play[data-state="playing"] .i-play, #btn-mute[data-state="muted"] .i-on { display: none; }
+        #btn-play[data-state="playing"] .i-pause, #btn-mute[data-state="muted"] .i-off { display: block; }
+        #btn-loop[aria-pressed="true"] { color: #ffd700; box-shadow: inset 0 0 0 1px #ffd700, 0 0 10px rgba(255, 215, 0, 0.45); }
+
+        /* Barras (progreso y volumen) */
+        .range {
+            -webkit-appearance: none;
+            appearance: none;
+            height: 20px;
+            margin: 0;
+            padding: 0;
+            background: transparent;
+            cursor: pointer;
+            --fill: 0%;
+        }
+        .range.seek { flex: 1; min-width: 0; width: 100%; }
+        .range::-webkit-slider-runnable-track {
+            height: 4px;
+            border-radius: 4px;
+            background: linear-gradient(90deg, #f1c40f var(--fill), rgba(255, 236, 200, 0.25) var(--fill));
+        }
+        .range::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 14px;
+            height: 14px;
+            margin-top: -5px;
+            border: 0;
+            border-radius: 50%;
+            background: #fff8ea;
+            box-shadow: 0 0 8px rgba(255, 200, 100, 0.9);
+        }
+        .range::-moz-range-track { height: 4px; border-radius: 4px; background: rgba(255, 236, 200, 0.25); }
+        .range::-moz-range-progress { height: 4px; border-radius: 4px; background: #f1c40f; }
+        .range::-moz-range-thumb {
+            width: 14px;
+            height: 14px;
+            border: 0;
+            border-radius: 50%;
+            background: #fff8ea;
+            box-shadow: 0 0 8px rgba(255, 200, 100, 0.9);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .player, .p-row, .extra, .pbtn { transition: none; }
+        }
+
+        /* Pantallas muy bajas: sin la mascota para que nada choque con la tarjeta */
+        @media (max-height: 600px), (min-width: 761px) and (max-width: 1129px) and (max-height: 700px) {
+            :root { --mascot-h: 0px; }
+            .mascot { display: none; }
+        }
+
+
+        /* La caricatura también abre y guarda el reproductor */
+        .mascot:active { transform: scale(.97); }
+        .mascot.pop { animation: mascot-pop .5s cubic-bezier(.34, 1.56, .64, 1); }
+        @keyframes mascot-pop {
+            0%   { transform: scale(1); }
+            40%  { transform: scale(1.05) translateY(-2px); }
+            100% { transform: scale(1); }
+        }
+        .mascot:focus-visible { outline: 2px solid #ffd700; outline-offset: 2px; border-radius: 14px; }
+
+        /* ===== Botón carátula: el ramo gira dentro de su círculo ===== */
+        .pbtn.cover {
+            width: 40px;
+            height: 40px;
+            overflow: hidden;
+            background: radial-gradient(circle at 50% 45%, rgba(255, 196, 120, 0.30), rgba(0, 0, 0, 0.38) 78%);
+            box-shadow: inset 0 0 0 1px rgba(255, 220, 150, 0.7), 0 0 12px rgba(255, 170, 80, 0.28);
+        }
+        .pbtn.cover:hover { box-shadow: inset 0 0 0 1px #ffd700, 0 0 16px rgba(255, 190, 90, 0.8); }
+        .pbtn.cover img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            padding: 2px;
+            object-fit: contain;
+            pointer-events: none;
+            user-select: none;
+            -webkit-user-drag: none;
+            animation: cover-spin 14s linear infinite;
+            animation-play-state: paused;
+            will-change: transform;
+        }
+        .pbtn.cover[data-playing="true"] img { animation-play-state: running; }
+        @keyframes cover-spin { to { transform: rotate(360deg); } }
+
+        /* Pantallas angostas: botones un poco más compactos para que todo quepa al abrir */
+        @media (max-width: 380px) {
+            .player { width: 132px; }
+            .pbtn { width: 32px; height: 32px; margin: 0 1px; }
+            .pbtn.main { width: 40px; height: 40px; }
+            .pbtn.cover { width: 36px; height: 36px; }
+            .player.open .extra { max-width: 32px; margin: 0 1px; }
+            .player.open .vol.extra { max-width: 100px; margin: 0 0 0 6px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .pbtn.cover img { animation: none; }
+            .mascot, .mascot.pop { animation: none; transition: none; }
+        }
+
+    </style>
+<style>@media (pointer: coarse){*,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}</style>
+</head>
+<body>
+    <div id="intro"></div>
+
+    <div id="bg-blur"></div>
+    <img id="bg-still" alt="" decoding="sync" fetchpriority="high" src="inicio/imagenes/fondo-atardecer.jpg">
+    <canvas id="particle-canvas"></canvas>
+    <script>
+        // La página se muestra recién cuando el fondo animado ya tiene su primer cuadro
+        let markReady;
+        window.pageReady = new Promise(r => { markReady = () => {
+            r();
+        }; });
+        setTimeout(() => markReady(), 3000);   // por si algo falla, nunca se queda oculta
+
+        const canvas = document.getElementById('particle-canvas');
+        const ctx = canvas.getContext('2d');   // con transparencia: los costados los pinta el fondo CSS
+                const img = document.getElementById('bg-still');
+
+        const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // Línea de la orilla (v = alto relativo de la foto) según la posición horizontal u
+        const SHORE = [[0, 0.36], [0.12, 0.44], [0.30, 0.47], [0.55, 0.475], [0.80, 0.49], [1, 0.50]];
+        const VH = 0.31;   // horizonte
+        function shoreAt(u) {
+            for (let i = 1; i < SHORE.length; i++) {
+                if (u <= SHORE[i][0]) {
+                    const a = SHORE[i - 1], b = SHORE[i];
+                    return a[1] + (b[1] - a[1]) * ((u - a[0]) / (b[0] - a[0]));
+                }
+            }
+            return SHORE[SHORE.length - 1][1];
+        }
+        const clamp = (x, a, b) => x < a ? a : (x > b ? b : x);
+        const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+
+        let cols, rows, base, frame, out, ww, fw, bw;
+        let U, rowW1s, rowW1c, rowW2s, rowW2c, rowF1s, rowF1c, rowF2s, rowF2c, glit;
+        let yW0, yW1, yF0, yB1, ampW, ampF, ampB;
+
+        // El cálculo pesado se hace en un generador: puede ir por trozos de unos pocos ms
+        // (mientras dura la entrada, que la anima el compositor) sin congelar la página.
+        let deadline = Infinity, builtW = 0, builtH = 0;
+        function* buildGen() {
+            const W = window.innerWidth, H = window.innerHeight;
+            builtW = W; builtH = H;
+            const dprc = Math.min(window.devicePixelRatio || 1, matchMedia('(pointer: coarse)').matches ? 1.5 : 2);
+            // Resolución interna: nítida pero con tope de píxeles para que fluya en cualquier equipo
+            const sc = Math.min(dprc, Math.sqrt(620000 / (W * H)));
+            cols = Math.max(2, Math.round(W * sc));
+            rows = Math.max(2, Math.round(H * sc));
+            canvas.width = cols; canvas.height = rows;
+
+            const t = document.createElement('canvas');
+            t.width = cols; t.height = rows;
+            const tc = t.getContext('2d', { willReadFrequently: true });
+            tc.imageSmoothingEnabled = true;
+            tc.imageSmoothingQuality = 'high';
+
+            const ir = img.naturalWidth / img.naturalHeight, sr = cols / rows;
+            let ox, dw, dh;
+
+            if (ir >= sr) {
+                // Celular / pantalla alta: la foto llena la pantalla (se recortan los costados)
+                dh = rows; dw = rows * ir; ox = (cols - dw) / 2;
+                tc.drawImage(img, ox, 0, dw, dh);
+            } else {
+                // PC / pantalla ancha: la foto se ve completa en lo alto; solo se recorta
+                // un poco (hasta 12 %) la parte de abajo. Los costados difuminados los
+                // pinta el fondo CSS (#bg-blur), que ya está visible desde el inicio.
+                dh = Math.min(rows * 1.12, cols / ir); dw = dh * ir; ox = (cols - dw) / 2;
+
+                // Costados: la misma foto muy desenfocada a pantalla completa (ancho 100 %,
+                // centrada). Va dentro del propio lienzo y ampliada por pasos, así queda suave
+                // (sin cuadros) y no cambia de aspecto cuando el lienzo toma el relevo.
+                const bh = cols / ir, by = (rows - bh) / 2;
+                let sbg = document.createElement('canvas');
+                sbg.width = 24; sbg.height = Math.max(2, Math.round(24 / ir));
+                let sctx = sbg.getContext('2d');
+                sctx.imageSmoothingEnabled = true; sctx.imageSmoothingQuality = 'high';
+                sctx.drawImage(img, 0, 0, sbg.width, sbg.height);
+                yield;
+                for (let k = 0; k < 2; k++) {
+                    const nb = document.createElement('canvas');
+                    nb.width = sbg.width * 4; nb.height = sbg.height * 4;
+                    const nctx = nb.getContext('2d');
+                    nctx.imageSmoothingEnabled = true; nctx.imageSmoothingQuality = 'high';
+                    nctx.drawImage(sbg, 0, 0, nb.width, nb.height);
+                    sbg = nb;
+                    yield;
+                }
+                tc.drawImage(sbg, 0, by, cols, bh);
+                yield;
+
+                const layer = document.createElement('canvas');
+                layer.width = cols; layer.height = rows;
+                const lc = layer.getContext('2d');
+                lc.drawImage(img, ox, 0, dw, dh);
+                const fade = dw * 0.07;
+                const g = lc.createLinearGradient(ox, 0, ox + dw, 0);
+                g.addColorStop(0, 'rgba(0,0,0,0)');
+                g.addColorStop(fade / dw, 'rgba(0,0,0,1)');
+                g.addColorStop(1 - fade / dw, 'rgba(0,0,0,1)');
+                g.addColorStop(1, 'rgba(0,0,0,0)');
+                lc.globalCompositeOperation = 'destination-in';
+                lc.fillStyle = g;
+                lc.fillRect(0, 0, cols, rows);
+                tc.drawImage(layer, 0, 0);
+            }
+
+            yield;
+            const imgData = tc.getImageData(0, 0, cols, rows);
+            base = imgData.data;
+            frame = new ImageData(cols, rows);
+            out = frame.data;
+            yield;
+
+            // ---- Mapas de movimiento (se calculan una sola vez) ----
+            const N = cols * rows;
+            ww = new Float32Array(N);
+            fw = new Float32Array(N);
+            bw = new Float32Array(N);
+            U = new Float32Array(cols);
+            glit = new Float32Array(cols);
+            for (let x = 0; x < cols; x++) {
+                const u = (x - ox) / dw;
+                U[x] = u;
+                const d = (u - 0.505) / 0.09;
+                glit[x] = Math.exp(-d * d);
+            }
+
+            rowW1s = new Float32Array(rows); rowW1c = new Float32Array(rows);
+            rowW2s = new Float32Array(rows); rowW2c = new Float32Array(rows);
+            rowF1s = new Float32Array(rows); rowF1c = new Float32Array(rows);
+            rowF2s = new Float32Array(rows); rowF2c = new Float32Array(rows);
+
+            yW0 = rows; yW1 = 0; yF0 = rows; yB1 = -1;
+            for (let y = 0; y < rows; y++) {
+                const v = y / dh;
+                // Ondas del agua: más juntas cerca del horizonte, más anchas cerca de la orilla
+                const tn = clamp((v - VH) / (0.50 - VH), 0, 1);
+                const a1 = 58 * Math.sqrt(tn + 0.03);
+                const a2 = a1 * 1.37;
+                rowW1s[y] = Math.sin(a1); rowW1c[y] = Math.cos(a1);
+                rowW2s[y] = Math.sin(a2); rowW2c[y] = Math.cos(a2);
+                rowF1s[y] = Math.sin(2.0 * v); rowF1c[y] = Math.cos(2.0 * v);
+                rowF2s[y] = Math.sin(-3.0 * v); rowF2c[y] = Math.cos(-3.0 * v);
+
+                for (let x = 0; x < cols; x++) {
+                    const u = U[x];
+                    if (u < 0.02 || u > 0.98) continue;
+                    const idx = y * cols + x;
+                    const edgeU = smooth(0.02, 0.09, u) * smooth(0.02, 0.09, 1 - u);
+                    const vs = shoreAt(u);
+
+                    // Ramas con pétalos (arriba): se mecen más en las puntas que cerca del tronco
+                    if (v < 0.30) {
+                        const dd = Math.hypot((u - 0.05) * dw / dh, v - 0.03);
+                        const b = (0.12 + 0.88 * smooth(0.04, 0.55, dd)) * (1 - smooth(0.20, 0.29, v)) * edgeU;
+                        if (b > 0.002) { bw[idx] = b; if (y > yB1) yB1 = y; }
+                    }
+
+                    // Agua
+                    if (v > VH && v < vs) {
+                        const dist = vs - v;
+                        const w = smooth(VH + 0.004, VH + 0.035, v) *
+                                  smooth(0.0, 0.03, dist) *
+                                  smooth(0.03, 0.17, u) * edgeU *
+                                  (0.25 + 0.75 * tn);
+                        if (w > 0.002) {
+                            ww[idx] = w;
+                            if (y < yW0) yW0 = y;
+                            if (y > yW1) yW1 = y;
+                        }
+                    }
+                    // Flores y pasto
+                    if (v > vs + 0.012) {
+                        const grow = 0.35 + 0.65 * clamp((v - 0.5) / 0.4, 0, 1);
+                        const lum = (0.3 * base[idx * 4] + 0.59 * base[idx * 4 + 1] + 0.11 * base[idx * 4 + 2]) / 255;
+                        // Las flores claras se mecen más que el pasto oscuro
+                        const f = smooth(vs + 0.012, vs + 0.14, v) * grow * edgeU * (0.45 + 1.1 * Math.pow(lum, 0.7));
+                        if (f > 0.002) {
+                            fw[idx] = f;
+                            if (y < yF0) yF0 = y;
+                        }
+                    }
+                }
+                if (performance.now() > deadline) yield;
+            }
+            ampW = dh * 0.0085;   // amplitud de las ondulaciones
+            ampF = dw * 0.0145;   // amplitud del vaivén de las flores
+            ampB = dw * 0.0062;   // las ramas se mecen menos que las flores (son más pesadas)
+        }
+
+        // Versión sin trozos (solo para cuando se cambia el tamaño de la ventana)
+        function buildSync() { deadline = Infinity; for (const _ of buildGen()); }
+        let cW1s, cW1c, cW2s, cW2c, cF1s, cF1c, cF2s, cF2c, cB1s, cB1c, cB2s, cB2c;
+
+        function draw(ts, e = 1) {
+            // e: intensidad del movimiento (0 = foto quieta, 1 = movimiento completo)
+            if (e === 0) { out.set(base); ctx.putImageData(frame, 0, 0); return; }
+            const aW = ampW * e, aF = ampF * e, aB = ampB * e;
+            if (!cW1s || cW1s.length !== cols) {
+                cW1s = new Float32Array(cols); cW1c = new Float32Array(cols);
+                cW2s = new Float32Array(cols); cW2c = new Float32Array(cols);
+                cF1s = new Float32Array(cols); cF1c = new Float32Array(cols);
+                cF2s = new Float32Array(cols); cF2c = new Float32Array(cols);
+                cB1s = new Float32Array(cols); cB1c = new Float32Array(cols);
+                cB2s = new Float32Array(cols); cB2c = new Float32Array(cols);
+            }
+            // Ángulos que cambian con el tiempo, por columna
+            for (let x = 0; x < cols; x++) {
+                const u = U[x];
+                let b = 2.2 * u - 2.3 * ts;  cW1s[x] = Math.sin(b); cW1c[x] = Math.cos(b);
+                b = 5.0 * u - 1.7 * ts;      cW2s[x] = Math.sin(b); cW2c[x] = Math.cos(b);
+                b = 1.1 * ts + 4.5 * u;      cF1s[x] = Math.sin(b); cF1c[x] = Math.cos(b);
+                b = 2.0 * ts + 11.0 * u;     cF2s[x] = Math.sin(b); cF2c[x] = Math.cos(b);
+                // Ramas: el mismo viento, pero con un vaivén mucho más lento y pausado
+                b = 0.42 * ts + 3.2 * u;     cB1s[x] = Math.sin(b); cB1c[x] = Math.cos(b);
+                b = 0.7 * ts + 6.5 * u;      cB2s[x] = Math.sin(b); cB2c[x] = Math.cos(b);
+            }
+
+            out.set(base);
+            const maxX = cols - 1.001, maxY = rows - 1.001;
+
+            // ---- Agua: ondulaciones que avanzan hacia la orilla ----
+            for (let y = yW0; y <= yW1; y++) {
+                const r1s = rowW1s[y], r1c = rowW1c[y], r2s = rowW2s[y], r2c = rowW2c[y];
+                for (let x = 0; x < cols; x++) {
+                    const idx = y * cols + x;
+                    const w = ww[idx];
+                    if (w === 0) continue;
+                    const s1 = r1s * cW1c[x] + r1c * cW1s[x];
+                    const s2 = r2s * cW2c[x] + r2c * cW2s[x];
+                    const s = 0.65 * s1 + 0.35 * s2;
+
+                    let sx = x - aW * 0.9 * w * s2;
+                    let sy = y - aW * w * s;
+                    sx = sx < 0 ? 0 : (sx > maxX ? maxX : sx);
+                    sy = sy < 0 ? 0 : (sy > maxY ? maxY : sy);
+                    const x0 = sx | 0, y0 = sy | 0;
+                    const fx = sx - x0, fy = sy - y0;
+                    const w00 = (1 - fx) * (1 - fy), w10 = fx * (1 - fy), w01 = (1 - fx) * fy, w11 = fx * fy;
+                    const i00 = (y0 * cols + x0) * 4, i10 = i00 + 4, i01 = i00 + cols * 4, i11 = i01 + 4;
+
+                    // Brillo: crestas que se encienden, sobre todo en el reflejo del sol
+                    const cr = s > 0 ? s * s * s : 0;
+                    const k = 1 + e * w * (0.07 * s + 0.26 * cr * (0.35 + 2.0 * glit[x]));
+
+                    const o = idx * 4;
+                    out[o]     = (base[i00]     * w00 + base[i10]     * w10 + base[i01]     * w01 + base[i11]     * w11) * k;
+                    out[o + 1] = (base[i00 + 1] * w00 + base[i10 + 1] * w10 + base[i01 + 1] * w01 + base[i11 + 1] * w11) * k;
+                    out[o + 2] = (base[i00 + 2] * w00 + base[i10 + 2] * w10 + base[i01 + 2] * w01 + base[i11 + 2] * w11) * k;
+                }
+            }
+
+            // ---- Flores: vaivén lateral por el viento ----
+            for (let y = yF0; y < rows; y++) {
+                const a1s = rowF1s[y], a1c = rowF1c[y], a2s = rowF2s[y], a2c = rowF2c[y];
+                const rowBase = y * cols;
+                for (let x = 0; x < cols; x++) {
+                    const idx = rowBase + x;
+                    const w = fw[idx];
+                    if (w === 0) continue;
+                    const g1 = a1s * cF1c[x] + a1c * cF1s[x];
+                    const g2 = a2s * cF2c[x] + a2c * cF2s[x];
+                    let sx = x - aF * w * (0.7 * g1 + 0.3 * g2);
+                    sx = sx < 0 ? 0 : (sx > maxX ? maxX : sx);
+                    const x0 = sx | 0, fx = sx - x0;
+                    const i0 = (rowBase + x0) * 4, i1 = i0 + 4;
+                    const o = idx * 4;
+                    out[o]     = base[i0]     + (base[i1]     - base[i0])     * fx;
+                    out[o + 1] = base[i0 + 1] + (base[i1 + 1] - base[i0 + 1]) * fx;
+                    out[o + 2] = base[i0 + 2] + (base[i1 + 2] - base[i0 + 2]) * fx;
+                }
+            }
+            // ---- Ramas: vaivén lento y corto (las flores se mueven más con el viento) ----
+            for (let y = 0; y <= yB1; y++) {
+                const a1s = rowF1s[y], a1c = rowF1c[y], a2s = rowF2s[y], a2c = rowF2c[y];
+                const rowBase = y * cols;
+                for (let x = 0; x < cols; x++) {
+                    const idx = rowBase + x;
+                    const w = bw[idx];
+                    if (w === 0) continue;
+                    const g1 = a1s * cB1c[x] + a1c * cB1s[x];
+                    const g2 = a2s * cB2c[x] + a2c * cB2s[x];
+                    let sx = x - aB * w * (0.85 * g1 + 0.15 * g2);
+                    let sy = y - aB * 0.25 * w * g2;
+                    sx = sx < 0 ? 0 : (sx > maxX ? maxX : sx);
+                    sy = sy < 0 ? 0 : (sy > maxY ? maxY : sy);
+                    const x0 = sx | 0, y0 = sy | 0;
+                    const fx = sx - x0, fy = sy - y0;
+                    const w00 = (1 - fx) * (1 - fy), w10 = fx * (1 - fy), w01 = (1 - fx) * fy, w11 = fx * fy;
+                    const i00 = (y0 * cols + x0) * 4, i10 = i00 + 4, i01 = i00 + cols * 4, i11 = i01 + 4;
+                    const o = idx * 4;
+                    out[o]     = base[i00]     * w00 + base[i10]     * w10 + base[i01]     * w01 + base[i11]     * w11;
+                    out[o + 1] = base[i00 + 1] * w00 + base[i10 + 1] * w10 + base[i01 + 1] * w01 + base[i11 + 1] * w11;
+                    out[o + 2] = base[i00 + 2] * w00 + base[i10 + 2] * w10 + base[i01 + 2] * w01 + base[i11 + 2] * w11;
+                }
+            }
+            ctx.putImageData(frame, 0, 0);
+        }
+
+        let last = 0, running = false, t0 = -1, ease = 0;
+        function loop(now) {
+            requestAnimationFrame(loop);
+            if (now - last < 33) return;   // ~30 cuadros por segundo
+            last = now;
+            if (t0 < 0) t0 = now;
+            ease = smooth(0, 2500, now - t0);   // el movimiento entra suave, sin saltos
+            draw(now / 1000, ease);
+        }
+
+        function runSliced(gen) {
+            return new Promise(resolve => {
+                const step = () => {
+                    deadline = performance.now() + 7;   // trozos de ~7 ms: el navegador respira entre uno y otro
+                    if (gen.next().done) resolve(); else setTimeout(step, 0);
+                };
+                step();
+            });
+        }
+
+        let started = false;
+        function start() {
+            if (started) return; started = true;
+            if (builtW !== window.innerWidth || builtH !== window.innerHeight) buildSync();   // cambió el tamaño mientras tanto
+            draw(0, 0);   // primer cuadro idéntico al fondo que ya se ve
+            // El lienzo entra con un desvanecido corto (lo anima el compositor): el centro es
+            // idéntico a la foto y los costados pasan suavemente al nuevo desenfoque.
+            if (reduceMotion) {
+                img.style.visibility = 'hidden';
+            } else {
+                canvas.style.opacity = '0';
+                void canvas.offsetWidth;
+                canvas.style.transition = 'opacity .7s ease';
+                canvas.style.opacity = '1';
+                setTimeout(() => { img.style.visibility = 'hidden'; }, 800);
+            }
+            requestAnimationFrame(() => markReady());
+            if (!reduceMotion && !running) { running = true; requestAnimationFrame(loop); }
+        }
+
+        // 1) La entrada (velo que se desvanece) la anima el compositor, así que el hilo
+        //    principal puede ir preparando la animación MIENTRAS dura, repartido en trozos.
+        const intro = document.getElementById('intro');
+        const introFinished = new Promise(resolve => {
+            let done = false;
+            const fin = () => { if (done) return; done = true; if (intro) intro.remove(); resolve(); };
+            if (intro) intro.addEventListener('animationend', fin, { once: true });
+            setTimeout(fin, 1500);
+        });
+        const imgDecoded = new Promise(resolve => {
+            if (img.complete && img.naturalWidth) resolve();
+            else {
+                img.addEventListener('load', resolve, { once: true });
+                img.addEventListener('error', () => { console.error('No se pudo cargar la imagen incrustada.'); markReady(); }, { once: true });
+                if (img.decode) img.decode().then(resolve).catch(() => {});
+            }
+        });
+        // Se espera al primer cuadro pintado para no retrasarlo
+        const firstPaint = new Promise(r => {
+            const t = setTimeout(r, 300);
+            requestAnimationFrame(() => setTimeout(() => { clearTimeout(t); r(); }, 0));
+        });
+        const mapsReady = Promise.all([imgDecoded, firstPaint]).then(() => runSliced(buildGen()));
+        // 2) Solo cuando la entrada terminó Y todo está calculado, el lienzo toma el relevo
+        Promise.all([mapsReady, introFinished]).then(start);
+
+        let rt;
+        window.addEventListener('resize', () => {
+            clearTimeout(rt);
+            rt = setTimeout(() => { if (started) { buildSync(); draw(last / 1000, reduceMotion ? 0 : ease); } }, 200);
+        });
+    </script>
+
+    <audio id="bg-music" loop preload="auto"></audio>
+    <div class="grain"></div>
+
+    <div class="card">
+        <h1>Mis dedicatorias “migajeras”</h1>
+        <div class="divider"><span></span></div>
+        <div class="links">
+            <a href="Parati.html" class="btn">Para ti, desde el universo</a>
+            <a href="Feliz21deSeptiembre.html" class="btn">Galaxia y flores amarillas por el 21</a>
+            <a href="FelizCumpleanos.html" class="btn">Tarjeta de feliz cumpleaños</a>
+        </div>
+    </div>
+
+    <div class="dock" id="dock">
+        <img class="mascot" id="mascot" alt="" role="button" tabindex="0" aria-label="Mostrar u ocultar el reproductor" draggable="false" width="320" height="258"
+             src="inicio/imagenes/personaje-audifonos.webp">
+        <div class="player" id="player" role="group" aria-label="Reproductor de música">
+            <div class="p-row p-info"><div class="in"><div class="pad">
+                <span class="p-title">Coming Up Roses</span> <span class="p-artist">· Harry Styles</span>
+            </div></div></div>
+            <div class="p-row p-seek"><div class="in"><div class="pad">
+                <span class="time" id="t-cur">0:00</span>
+                <input class="range seek" id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Posición de la canción">
+                <span class="time dur" id="t-dur">0:00</span>
+            </div></div></div>
+            <div class="p-controls">
+                <button type="button" class="pbtn cover" id="btn-cover" data-playing="false" aria-expanded="false" aria-label="Mostrar u ocultar el reproductor" title="Carátula">
+                    <img alt="" draggable="false" width="132" height="132" src="data:image/webp;base64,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">
+                </button>
+                <button type="button" class="pbtn extra" id="btn-loop" aria-pressed="true" aria-label="Repetir canción" title="Repetir">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3l3 3-3 3M4 11V9.5A3.5 3.5 0 0 1 7.5 6H20M7 21l-3-3 3-3M20 13v1.5a3.5 3.5 0 0 1-3.5 3.5H4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button type="button" class="pbtn extra" id="btn-back" aria-label="Retroceder 10 segundos" title="Retroceder 10 s">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5a7.5 7.5 0 1 1-7.5 7.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M12 1.5L8.5 4.5 12 7.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><text x="12" y="15.3" text-anchor="middle" font-size="7.5" font-style="italic" font-family="'Times New Roman',serif" fill="currentColor">10</text></svg>
+                </button>
+                <button type="button" class="pbtn main" id="btn-play" data-state="paused" aria-label="Reproducir música" title="Reproducir / pausar">
+                    <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.6.6 0 0 0 .9.5l10.6-6.8a.6.6 0 0 0 0-1L8.9 4.7a.6.6 0 0 0-.9.5z" fill="currentColor"/></svg>
+                    <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.2" y="4.8" width="4" height="14.4" rx="1.2" fill="currentColor"/><rect x="13.8" y="4.8" width="4" height="14.4" rx="1.2" fill="currentColor"/></svg>
+                </button>
+                <button type="button" class="pbtn extra" id="btn-fwd" aria-label="Adelantar 10 segundos" title="Adelantar 10 s">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5a7.5 7.5 0 1 0 7.5 7.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M12 1.5L15.5 4.5 12 7.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><text x="12" y="15.3" text-anchor="middle" font-size="7.5" font-style="italic" font-family="'Times New Roman',serif" fill="currentColor">10</text></svg>
+                </button>
+                <button type="button" class="pbtn" id="btn-mute" data-state="on" aria-label="Silenciar" title="Sonido">
+                    <svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18.2 6.5a8 8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    <svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9.5l5 5M20.5 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </button>
+                <input class="range vol extra" id="vol" type="range" min="0" max="100" step="1" value="60" aria-label="Volumen">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Música de fondo con reproductor. La canción va incrustada en este mismo
+        // archivo (MP3 en base64), así que no hace falta subir ningún otro archivo.
+
+        (function () {
+            const $ = id => document.getElementById(id);
+            const audio = $('bg-music'), player = $('player');
+            const btnPlay = $('btn-play'), btnMute = $('btn-mute'), btnLoop = $('btn-loop');
+            const btnBack = $('btn-back'), btnFwd = $('btn-fwd');
+            const btnCover = $('btn-cover'), mascot = $('mascot');
+            const seek = $('seek'), vol = $('vol'), tCur = $('t-cur'), tDur = $('t-dur');
+
+            // Armar el audio a partir del base64, por trozos pequeños y cediendo el turno entre
+            // uno y otro: así nunca hay una tarea larga que trabe la animación al arrancar.
+            const audioReady = (window.pageReady || Promise.resolve())
+                .then(() => { audio.src = 'inicio/musica/coming-up-roses-harry-styles.mp3'; });
+            audio.loop = true;
+            let quiereMusica = true;   // true mientras la persona no la pause
+            audio.addEventListener('play', () => { quiereMusica = true; });
+            audio.volume = 0.6;
+            let lastVol = 0.6;
+
+            const fmt = s => {
+                if (!isFinite(s)) s = 0;
+                s = Math.max(0, Math.floor(s));
+                return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+            };
+            const fill = el => el.style.setProperty('--fill', ((el.value - el.min) / (el.max - el.min) * 100) + '%');
+
+            // ---- Estado visual ----
+            function syncPlay() {
+                const playing = !audio.paused && !audio.ended;
+                btnPlay.dataset.state = playing ? 'playing' : 'paused';
+                btnCover.dataset.playing = playing ? 'true' : 'false';   // el ramo solo gira mientras suena
+                btnPlay.setAttribute('aria-label', playing ? 'Pausar música' : 'Reproducir música');
+            }
+            function syncVolume() {
+                const muted = audio.muted || audio.volume === 0;
+                btnMute.dataset.state = muted ? 'muted' : 'on';
+                btnMute.setAttribute('aria-label', muted ? 'Activar sonido' : 'Silenciar');
+                vol.value = muted ? 0 : Math.round(audio.volume * 100);
+                fill(vol);
+            }
+            let dragging = false;
+            function syncTime() {
+                tDur.textContent = fmt(audio.duration);
+                if (dragging) return;
+                const d = audio.duration;
+                seek.value = d ? audio.currentTime / d * 1000 : 0;
+                fill(seek);
+                tCur.textContent = fmt(audio.currentTime);
+            }
+            ['play', 'pause', 'ended', 'playing'].forEach(e => audio.addEventListener(e, syncPlay));
+            ['timeupdate', 'loadedmetadata', 'durationchange'].forEach(e => audio.addEventListener(e, syncTime));
+            audio.addEventListener('volumechange', syncVolume);
+            syncPlay(); syncVolume(); syncTime();
+
+            // ---- Controles ----
+            btnPlay.addEventListener('click', () => {
+                open();   // el botón de play también despliega el reproductor
+                if (audio.paused) audioReady.then(() => audio.play()).catch(() => {}); else { quiereMusica = false; audio.pause(); }
+            });
+            btnMute.addEventListener('click', () => {
+                if (audio.muted || audio.volume === 0) {
+                    audio.muted = false;
+                    if (audio.volume === 0) audio.volume = lastVol || 0.6;
+                } else {
+                    lastVol = audio.volume;
+                    audio.muted = true;
+                }
+            });
+            vol.addEventListener('input', () => {
+                const v = vol.value / 100;
+                audio.muted = false;
+                audio.volume = v;
+                if (v > 0) lastVol = v;
+                fill(vol);
+            });
+            btnLoop.addEventListener('click', () => {
+                audio.loop = !audio.loop;
+                btnLoop.setAttribute('aria-pressed', String(audio.loop));
+            });
+            const jump = s => {
+                const d = audio.duration || 0;
+                audio.currentTime = Math.min(Math.max(audio.currentTime + s, 0), Math.max(d - 0.05, 0));
+            };
+            btnBack.addEventListener('click', () => jump(-10));
+            btnFwd.addEventListener('click', () => jump(10));
+
+            seek.addEventListener('pointerdown', () => { dragging = true; });
+            ['pointerup', 'pointercancel', 'change', 'blur'].forEach(e => seek.addEventListener(e, () => { dragging = false; }));
+            seek.addEventListener('input', () => {
+                const d = audio.duration || 0;
+                audio.currentTime = seek.value / 1000 * d;
+                tCur.textContent = fmt(audio.currentTime);
+                fill(seek);
+            });
+
+            // ---- Abrir / guardar el reproductor ----
+            // El reproductor se abre al tocar la carátula (ramo), la caricatura o el botón de play (estos dos
+            // solo lo abren o, la caricatura y la carátula, también lo guardan). Los bordes y el botón de sonido
+            // no lo abren; tocar fuera lo guarda.
+            const isOpen = () => player.classList.contains('open');
+            const setOpen = v => {
+                player.classList.toggle('open', v);
+                btnCover.setAttribute('aria-expanded', String(v));
+            };
+            const open = () => setOpen(true);
+            const close = () => setOpen(false);
+            const toggle = () => setOpen(!isOpen());
+            const pop = () => { mascot.classList.remove('pop'); void mascot.offsetWidth; mascot.classList.add('pop'); };
+
+            btnCover.addEventListener('click', e => { e.stopPropagation(); toggle(); });
+            mascot.addEventListener('click', () => { toggle(); pop(); });
+            mascot.addEventListener('keydown', e => {
+                if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); pop(); }
+            });
+            document.addEventListener('pointerdown', e => {
+                if (!player.contains(e.target) && e.target !== mascot) close();
+            }, true);
+            document.addEventListener('keydown', e => {
+                if (e.key === 'Escape') { close(); if (player.contains(document.activeElement)) document.activeElement.blur(); }
+            });
+
+            // ---- Primera entrada: suena sola si el navegador deja; si no, con el primer toque ----
+            const gestures = ['pointerup', 'touchend', 'click', 'keydown'];
+            function stopWaiting() { gestures.forEach(e => window.removeEventListener(e, onGesture, true)); }
+            function onGesture(e) {
+                if (e.type === 'keydown' && e.key === 'Escape') return;
+                if (btnPlay.contains(e.target)) return;   // ese botón se encarga solo
+                audioReady.then(() => audio.play()).then(stopWaiting).catch(() => {});
+            }
+
+            // ---- Regreso desde otra página: 1 s después de un toque, o sola a los 3 s ----
+            const toques = ['touchend', 'click', 'keydown'];
+            let espera, tocado = false;
+            const leer = () => { try { return JSON.parse(sessionStorage.getItem('musicaInicio')); } catch (err) { return null; } };
+            const guardar = salio => {
+                // si la canción aún no cargó, se conserva la posición anterior
+                const antes = leer(), t = audio.readyState ? audio.currentTime : (antes ? antes.t : 0);
+                try { sessionStorage.setItem('musicaInicio', JSON.stringify({ t, salio })); } catch (err) {}
+            };
+            function terminarRegreso() {
+                clearTimeout(espera);
+                toques.forEach(e => window.removeEventListener(e, alTocar, true));
+                audio.muted = false;
+            }
+            function seguir(pos) {
+                audioReady.then(() => {
+                    if (pos !== undefined) audio.currentTime = pos;
+                    audio.muted = false;
+                    return audio.play();
+                }).then(terminarRegreso).catch(() => { tocado = false; });   // bloqueada: espera un toque
+            }
+            function alTocar(e) {
+                if (e.key === 'Escape') return;
+                if (btnPlay.contains(e.target)) { if (tocado) { const g = leer(); audio.pause(); if (g) audio.currentTime = g.t; } terminarRegreso(); tocado = false; return; }
+                if (tocado) return;
+                tocado = true;
+                clearTimeout(espera);
+                const g = leer(), pos = g ? g.t : audio.currentTime;
+                // En silencio durante el toque, para que el celular permita sonar 1 s después
+                audio.pause();
+                audio.muted = true;
+                audio.play().catch(() => {});
+                espera = setTimeout(() => seguir(pos), 1000);
+            }
+            function regresar() {
+                const g = leer();
+                if (!g || !g.salio) return false;
+                stopWaiting();
+                terminarRegreso();
+                tocado = false;
+                audio.pause();
+                guardarRegreso(g.t);
+                toques.forEach(e => window.addEventListener(e, alTocar, true));
+                espera = setTimeout(() => seguir(g.t), 3000);
+                return true;
+            }
+            function guardarRegreso(t) {
+                try { sessionStorage.setItem('musicaInicio', JSON.stringify({ t, salio: false })); } catch (err) {}
+                // se conserva la posición para el toque o la espera
+            }
+
+            // Al tocar un enlace a otra página se anota dónde iba la música
+            document.addEventListener('click', e => {
+                const enlace = e.target.closest && e.target.closest('a[href$=".html"]');
+                if (enlace) { terminarRegreso(); guardar(true); }
+            }, true);
+            window.addEventListener('pagehide', () => { const g = leer(); if (g && g.salio) terminarRegreso(); });
+            window.addEventListener('pageshow', e => { if (e.persisted) regresar(); });
+            document.addEventListener('visibilitychange', () => { if (!document.hidden) regresar(); });
+
+            const previo = leer();
+            if (previo) audio.addEventListener('loadedmetadata', () => { audio.currentTime = previo.t; }, { once: true });
+            if (!regresar()) {
+                audioReady.then(() => audio.play()).then(stopWaiting).catch(() => {
+                    gestures.forEach(e => window.addEventListener(e, onGesture, true));
+                });
+            }
+
+            // Controles del sistema (pantalla de bloqueo, teclas multimedia)
+            if ('mediaSession' in navigator && window.MediaMetadata) {
+                try {
+                    navigator.mediaSession.metadata = new MediaMetadata({ title: 'Coming Up Roses', artist: 'Harry Styles' });
+                    navigator.mediaSession.setActionHandler('play', () => audio.play());
+                    navigator.mediaSession.setActionHandler('pause', () => { quiereMusica = false; audio.pause(); });
+                } catch (err) {}
+            }
+        })();
+    </script>
+
+
+</body>
+</html>
